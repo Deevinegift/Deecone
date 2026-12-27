@@ -1,6 +1,6 @@
 # Bank entry template
 
-Name the storyline for its shape, not its source. Write the beats with no names, quotes or specific scenes from the reference, so the entry can only be reused as a pattern. The source goes in one line at the end, for the user's own reference.
+This goes at the top of each saved document, above the full breakdown. Name the storyline for its shape, not its source. Write the beats with no names, quotes or specific scenes from the reference, so this part can only be reused as a pattern. Details of the reference video belong in the breakdown below it.
 
 ```markdown
 # [Storyline name]
@@ -28,10 +28,6 @@ When this structure falls flat.
 
 ## Ideas it could carry
 - 
-
-## Results log
-| Date | Video | What I changed | How it did |
-|---|---|---|---|
 
 Studied from: [title or link], saved [date]
 ```

@@ -11,11 +11,19 @@ Learn the storytelling architecture behind content the user admires, show what e
 
 | Mode | When | Steps |
 |---|---|---|
-| **Study** | They share a video, transcript or description | 1-4, then offer 5 |
+| **Study** | They share a video, transcript or description | 1-4 in full, then offer 5 |
 | **Bank** | "Save this", "bank this" | 5 |
 | **Create** | They bring an idea or project | 6-8, no new video needed |
 
-Stop at natural decision points (save it? which storyline? which version?) so the user steers. Do not run all eight steps in one reply.
+In Study mode, always give the complete breakdown (`references/breakdown.md` has the layout). Do not shorten it to a summary or ask whether they want the long version: the detail is what shows the user how to rework the idea for their own shoot.
+
+After that, stop at decision points (save it? which storyline? which version?) so the user steers.
+
+## Know the creator
+
+Before Step 4, look for a "Creator Profile" in the Storyline Bank, then in memory or the conversation. It covers topics, platforms, audience, voice, and how viewers should feel. If there is none, ask for those in one short message, and offer to save the answers beside the bank. Use it to shape every suggestion, but keep it out of Steps 2 and 3, which describe someone else's video.
+
+The profile and the bank are personal. Keep them in the user's private storage, never in a public repository.
 
 ## Step 1: Understand the reference video
 
@@ -76,20 +84,28 @@ Finish with **the engine**: one sentence naming the thing that must survive any 
 
 Give each a title, one line on the story, and why it fits the engine. Vary them truly; the same story with a new location is not a new concept.
 
+**Make it yours:** finish with two or three ways the user could shoot this architecture from their own life or topics. For each, give the hook, how the beats map across, and what to film first. If they post on both short and long formats, say which suits the idea.
+
 **Originality check:** could someone who saw the reference guess it from this concept? If so, change more. Keep the architecture; leave behind the lines, specific scenes, jokes and personal events.
 
 ## Step 5: Storyline Bank
 
-Present the storyline as a bank entry using `references/bank-entry.md`, then ask whether to save it. Save only after a yes, because the user curates this library.
+Turn the finished breakdown into one document: the reusable pattern first (`references/bank-entry.md`), then the full breakdown. Ask whether to save it, and save only after a yes, because the user curates this library.
 
-**Where it lives.** Look for an existing bank first: a `storyline-bank/` folder in the current project, or a "Storyline Bank" folder in the user's connected cloud storage. If there is none, ask once where to keep it, and create it there. Files left only in a temporary session disappear, so if nothing permanent is available, hand over the entry as a file and say it still needs a home.
+**Where it lives.** One document per storyline in a "Storyline Bank" folder in the user's Google Drive.
 
-One file per storyline, plus an `index.md` with a row for each: name, style, theme, techniques, best for, engine. Check the index for a near-duplicate before saving; offer to add to the existing entry instead. Confirm a save only after it has succeeded.
+1. Search Drive for the folder; create it if missing. Check for a near-duplicate storyline and mention it before saving.
+2. Create a Google Doc in the folder titled `[Storyline name] | [style] | [best for]`, so it can be recognised at a glance.
+3. Read the document back, then give the user its link. Say it is saved only once that works.
+
+If Drive is not connected or refuses, say so in one line and hand over the same document as a downloadable Word file for the user to keep. Mention that a file handed over this way must be shared again before it can be searched later.
+
+The Drive connector can create documents but may not be able to edit them. Put additions, such as results, in a new document named after the storyline, unless an editing tool is available. Never delete or replace a bank document unasked.
 
 ## Step 6: Retrieve from the bank
 
 1. Get the new idea. If unclear, ask one question covering the subject and the feeling they want viewers left with.
-2. Search the index by how the story works (emotion, tension, shape), not just by matching topic. A cooking story may suit a course launch.
+2. List the bank's documents, then search their text by how the story works (style, emotion, technique), not just by matching topic. A cooking story may suit a course launch.
 3. Open the best matches and recommend up to three, ranked, each with why it fits and what could go wrong.
 
 If nothing fits, or the bank is empty, say so and offer a pattern from the toolkit, clearly labelled as not from their bank.
@@ -98,7 +114,7 @@ If nothing fits, or the bank is empty, say so and offer a pattern from the toolk
 
 Once they choose a storyline, develop two or three clearly different ways to apply it. For each: the angle, how each beat maps to their subject, and what makes it theirs.
 
-Fit it to their subject, personality, audience and goal. Look for `creator-profile.md` beside the bank; if absent, use what the conversation shows, ask only for what is missing, and offer to save it.
+Fit it to their subject, personality, audience and goal, using the creator profile.
 
 For real-life content such as vlogs and trips, build on what actually happened. If it has not been filmed yet, list moments to watch for. Never write fake conflict or invented events as though they were true, since the user's audience trusts them.
 
@@ -117,7 +133,7 @@ For the chosen version, deliver:
 
 Check the result against the engine. If the appeal has been lost, say where and fix it. Write a full script only if asked.
 
-If the user later shares how the video performed, offer to add it to that storyline's results log, so the bank learns what works for them.
+If the user later shares how the video performed, offer to save the result beside that storyline, so later recommendations can favour what works for them.
 
 ## Style
 
