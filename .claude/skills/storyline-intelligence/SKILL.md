@@ -31,10 +31,12 @@ Work in this order, every time: **words, then pictures, then the two together, t
 
 **1. What is said.** Transcribe the whole video first. Get a timestamped transcript, using the first of these that works:
 1. A transcript or captions the user supplied, or a subtitle track inside the file.
-2. A speech-to-text tool available in this session, run on the video's audio.
+2. Speech-to-text on the video's audio: `scripts/transcribe.sh VIDEO [language]` (needs ffmpeg, Python and internet on first run), or another speech tool in this session.
 3. The user: ask for a transcript, or a quick description of what is said and what happens.
 
 Try 1 and 2 before asking; the user expects to upload a video and have it understood. Keep their work to a minimum.
+
+Speech-to-text mishears names, slang and accents. If the video has captions on screen, crop that strip from the frames and correct the transcript against it; the creator's captions win.
 
 Read the transcript through before moving on, and check that it makes sense and covers the full length of the video. If the words cannot be recovered, stop, say what failed, and ask for option 3. Do not give a breakdown based on pictures alone. The one exception is a video with no speech: confirm that, tell the user, and work from on-screen text and pictures.
 
