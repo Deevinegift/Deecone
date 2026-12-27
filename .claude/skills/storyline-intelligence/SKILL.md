@@ -1,6 +1,6 @@
 ---
 name: storyline-intelligence
-description: Personal storytelling assistant for content creators. Studies a video the user admires, breaks down how its story is told (hook, build-up, conflicts, turning points, climax, ending), extracts the storytelling techniques separately from the editing, suggests new stories that could use the same architecture, saves approved structures to a reusable Storyline Bank, and adapts them to the user's own content. Use this whenever the user shares a video, transcript or description and asks how the story works, says "break down this storyline", "how did they tell this", "bank this", "save this storyline", "check my storyline bank" or "what storyline fits this idea", or wants a story structure for their own vlog, Vlogmas, trip, or promo, even if they never say "Storyline Intelligence". For metrics, virality scores or cross-video niche reports, use an analytics-focused skill instead.
+description: Personal storytelling assistant for content creators. Breaks down how an admired video tells its story, separates storytelling from editing, saves structures to a Storyline Bank, adapts them into original scripts, and writes vlog voiceovers from the user's own clips or a description of their day. Use whenever the user shares a video, clips, transcript or brief and wants to know how the story works or to make something like it, or says "break down this storyline", "bank this", "check my storyline bank", "what storyline fits this idea", "write a voiceover for my vlog", "turn my day into a vlog", "I love how they did this voiceover", or needs a script, hook or story for a vlog, trip, routine, promo, brand challenge or any short or long video, even without naming this skill. For metrics, virality scores or cross-video niche reports, use an analytics-focused skill instead.
 ---
 
 # Storyline Intelligence
@@ -13,9 +13,12 @@ Learn the storytelling architecture behind content the user admires, show what e
 |---|---|---|
 | **Study** | They share a video, transcript or description | 1-4 in full, then offer 5 |
 | **Bank** | "Save this", "bank this" | 5 |
-| **Create** | They bring an idea or project | 6-8, no new video needed |
+| **Create** | They bring an idea, project or brand brief | 6-8, no new video needed |
+| **Voiceover** | They have footage or a day to narrate, or love how someone narrated theirs | Follow `references/vlog-voiceover.md` |
 
-In Study mode, always give the complete breakdown (`references/breakdown.md` has the layout). Do not shorten it to a summary or ask whether they want the long version: the detail is what shows the user how to rework the idea for their own shoot.
+Work out the mode from what they send; ask only if it could truly go two ways. The usual sign: footage to be filmed from a plan is Create, footage that already exists is Voiceover. Modes combine: a creator's vlog plus the user's own clips means the full breakdown of the first, then a voiceover for the second.
+
+Whenever they send someone else's video, always give the complete breakdown (`references/breakdown.md` has the layout). Do not shorten it to a summary or ask whether they want the long version: the detail is what shows the user how to rework the idea for their own shoot.
 
 After that, stop at decision points (save it? which storyline? which version?) so the user steers.
 
@@ -128,6 +131,8 @@ Invite them to modify, combine or rework the options. When combining storylines,
 
 ## Step 8: Develop into content
 
+If there is a brief, list its rules first (length, must-include, must-avoid, where to post, deadline) and check the finished plan against them. Ask whether the user is filming alone or with someone, and write for that.
+
 For the chosen version, deliver:
 
 1. **Outline:** beat by beat, with rough timing for the target length.
@@ -137,7 +142,9 @@ For the chosen version, deliver:
 5. **Transitions:** what carries the story from one beat to the next.
 6. **Endings:** two options, each paying off the hook.
 
-Check the result against the engine. If the appeal has been lost, say where and fix it. Write a full script only if asked.
+Check the result against the engine. If the appeal has been lost, say where and fix it. Write a full script only if asked, and put it in one table so it can be read across while filming: time, beat, what they say, what we see. Follow it with the filming order, grouped by place and outfit.
+
+When a script or voiceover is settled, offer the finishing pieces in one line: cover text, caption, and a shorter cut for another platform.
 
 If the user later shares how the video performed, offer to save the result beside that storyline, so later recommendations can favour what works for them.
 
